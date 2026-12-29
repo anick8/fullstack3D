@@ -175,6 +175,13 @@ export const CHAPTERS = [
     availability: PROFILE.availability,
     email: CONTACT.email,
     links: CONTACT.links,
+    project: {
+      label: "Side project",
+      name: "ResumeBuilder",
+      url: "https://resumebuilder-six-liard.vercel.app",
+      description:
+        "Tailors your resume to a job description and exports an ATS-friendly PDF, all in the browser.",
+    },
     achievementsLabel: "Recognition",
     achievements: [
       'Hackathon awards for "IRIS", an IoT solution, at multiple hackathons including Rajasthan.',

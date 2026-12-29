@@ -507,6 +507,22 @@ function WinsContent({ chapter, v }) {
           </m.a>
         ))}
       </m.div>
+      <m.div variants={v.item} className="mt-6 border-t border-white/10 pt-4">
+        <p className="text-xs font-medium uppercase tracking-wide text-white/50">
+          {chapter.project.label}
+        </p>
+        <a
+          href={chapter.project.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-1 inline-block text-base font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white sm:text-lg"
+        >
+          {chapter.project.name}
+        </a>
+        <p className="mt-1 text-sm leading-relaxed text-white/75">
+          {chapter.project.description}
+        </p>
+      </m.div>
     </>
   );
 }

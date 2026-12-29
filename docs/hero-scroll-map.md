@@ -80,6 +80,9 @@ A fixed contact bar (`src/components/ContactBar.jsx`, top-right) sits above
 every chapter for the whole runway: email (click copies, falls back to mailto),
 LinkedIn (also serves as the resume) and GitHub.
 
+The `wins` card also links to the ResumeBuilder live demo, below the contact
+links (`project` in `src/data/hero.js`).
+
 ## Visibility math
 
 Scroll decides *whether* a chapter is shown; a timed animation decides *how*,
